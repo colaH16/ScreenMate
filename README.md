@@ -1,3 +1,5 @@
+<a href="https://dev.cola16.app/#screenmate"><img src="App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" width="96" height="96" alt="ScreenMate"></a>
+
 # ScreenMate (가칭)
 
 아이폰·아이패드에서 **Mac 기본 화면 공유**에 접속하는 공용 네이티브 앱. 내부적으로 Apple RFB(VNC)
